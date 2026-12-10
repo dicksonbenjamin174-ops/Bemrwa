@@ -19,6 +19,7 @@ const routes = new Set(['/','/about','/services','/fleet','/safety','/corporate'
 const types = {'index.html':'text/html; charset=utf-8','style.css':'text/css; charset=utf-8','app.js':'text/javascript; charset=utf-8','logo.png':'image/png','hero.jpg':'image/jpeg'}
 types['founder.jpg'] = types['team.jpg'] = types['dickson.jpg'] = 'image/jpeg'
 types['road.jpg'] = types['port.jpg'] = 'image/jpeg'
+types['sitemap.xml'] = 'application/xml; charset=utf-8'
 const initial = {services:[
   ['Road freight transportation','Road transport planned around collection, delivery and route requirements.'],
   ['Commercial cargo transportation','Cargo transport scoped to load characteristics and handling requirements.'],
