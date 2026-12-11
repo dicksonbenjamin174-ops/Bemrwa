@@ -17,6 +17,7 @@ const quoteFields = ['company','email','phone','cargo','destination']
 const jobFields = ['name','email','phone','position','experience']
 const routes = new Set(['/','/about','/services','/fleet','/safety','/corporate','/contact','/quotation','/careers','/staff-portal'])
 const types = {'index.html':'text/html; charset=utf-8','style.css':'text/css; charset=utf-8','app.js':'text/javascript; charset=utf-8','logo.png':'image/png','hero.jpg':'image/jpeg'}
+types['favicon.png'] = 'image/png'
 types['founder.jpg'] = types['team.jpg'] = types['dickson.jpg'] = 'image/jpeg'
 types['road.jpg'] = types['port.jpg'] = 'image/jpeg'
 types['sitemap.xml'] = 'application/xml; charset=utf-8'
